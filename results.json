@@ -1,0 +1,49 @@
+{
+  "best_model": "Random Forest",
+  "cross_validation": {
+    "Logistic Regression": {
+      "threshold": 0.097,
+      "pr_auc": 0.752,
+      "roc_auc": 0.977,
+      "precision": 0.77,
+      "recall": 0.778,
+      "frauds_caught": 294,
+      "frauds_missed": 84,
+      "false_alarms": 88,
+      "correct_normal": 226514
+    },
+    "Logistic Regression (balanced)": {
+      "threshold": 1.0,
+      "pr_auc": 0.739,
+      "roc_auc": 0.981,
+      "precision": 0.849,
+      "recall": 0.775,
+      "frauds_caught": 293,
+      "frauds_missed": 85,
+      "false_alarms": 52,
+      "correct_normal": 226550
+    },
+    "Random Forest": {
+      "threshold": 0.404,
+      "pr_auc": 0.84,
+      "roc_auc": 0.958,
+      "precision": 0.916,
+      "recall": 0.807,
+      "frauds_caught": 305,
+      "frauds_missed": 73,
+      "false_alarms": 28,
+      "correct_normal": 226574
+    }
+  },
+  "test": {
+    "threshold": 0.404,
+    "pr_auc": 0.796,
+    "roc_auc": 0.942,
+    "precision": 0.959,
+    "recall": 0.747,
+    "frauds_caught": 71,
+    "frauds_missed": 24,
+    "false_alarms": 3,
+    "correct_normal": 56648
+  }
+}

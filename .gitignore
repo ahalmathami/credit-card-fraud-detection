@@ -1,0 +1,16 @@
+# Dataset and trained model (too large for GitHub)
+data/*.csv
+models/
+
+# Created by predict.py
+predictions.csv
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+
+# System files
+desktop.ini
+.DS_Store
